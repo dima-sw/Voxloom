@@ -1,0 +1,48 @@
+{
+  "design_it": {
+    "label": "Design IT",
+    "language": "it",
+    "style": "An Italian female documentary narrator, mature, warm, clear diction, speaking calmly.",
+    "text": "Il mare è calmo. Dalla finestra del faro vedo le prime barche rientrare nel porto."
+  },
+  "clone_it": {
+    "label": "Clone IT",
+    "language": "it",
+    "text": "Che meraviglia! Il sentiero attraversa il bosco e arriva fino alla spiaggia."
+  },
+  "cross_en": {
+    "label": "Clone IT → EN",
+    "language": "en",
+    "text": "The last train leaves at seven. Shall we walk to the station together?"
+  },
+  "tts_en": {
+    "label": "Sintesi EN",
+    "language": "en",
+    "text": "Behind the old lighthouse, a group of bright yellow birds flew into the morning sky."
+  },
+  "cross_it": {
+    "label": "Clone EN → IT",
+    "language": "it",
+    "text": "Stasera il cielo è limpido. Riusciremo a vedere le stelle cadenti?"
+  },
+  "long_it": {
+    "label": "Lettura IT",
+    "language": "it",
+    "text": "Quando la barca apparve tra le onde, il guardiano si alzò dalla sedia e scese di corsa i gradini del faro. Sulla banchina lo aspettava una donna con una valigia azzurra. Era sua sorella e non la vedeva da anni.\n\n«Come hai fatto a trovarmi?» le chiese. «È stato facile», rispose lei, «ho seguito la luce». Poi scoppiarono a ridere. In lontananza, il suono della campana annunciava l'arrivo della sera.\n\nRisalirono insieme la scala a chiocciola. Dal terrazzo si vedevano il porto, il mercato e i tetti delle case più antiche. Per la prima volta dopo tanto tempo, il guardiano sentì di essere tornato a casa."
+  },
+  "technical_it": {
+    "label": "Numeri e abbreviazioni IT",
+    "language": "it",
+    "text": "Il 15 dicembre 2026 alle 14:30 la dott.ssa Bianchi ha salvato 3,5 GB di file WAV a 48 kHz. La GPU ha elaborato 72 campioni in 11 secondi."
+  },
+  "technical_en": {
+    "label": "Numeri e abbreviazioni EN",
+    "language": "en",
+    "text": "On December 15, 2026, Dr. Smith exported 3.5 GB of WAV files at 48 kHz. The GPU processed 72 samples in 11 seconds."
+  },
+  "dialogue_en": {
+    "label": "Dialogo EN",
+    "language": "en",
+    "text": "“You're here!” she cried. “I thought you left this morning.” He smiled and whispered, “I couldn't leave without saying goodbye.”"
+  }
+}

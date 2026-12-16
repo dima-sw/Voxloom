@@ -1,0 +1,10 @@
+Diarization uses sherpa-onnx (Apache-2.0) and its ONNX exports.
+https://github.com/k2-fsa/sherpa-onnx
+
+Segmentation weights: pyannote/segmentation-3.0 (MIT, copyright CNRS).
+The upstream MIT license is inside segmentation.tar.bz2.
+https://huggingface.co/pyannote/segmentation-3.0
+
+Speaker embeddings: 3D-Speaker ERes2Net base (Apache-2.0).
+https://modelscope.cn/models/iic/speech_eres2net_base_sv_zh-cn_3dspeaker_16k
+https://github.com/modelscope/3D-Speaker

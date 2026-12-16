@@ -1,0 +1,8 @@
+BandIt v2 by Karn N. Watcharasupat and Alexander Lerch.
+Code Apache-2.0. https://github.com/kwatcharasupat/bandit-v2
+Model checkpoint-multi.ckpt from the authors.
+https://doi.org/10.5281/zenodo.12701995
+Weights and any redistributed adaptations are CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+Paper: Remastering Divide and Remaster: A Cinematic Audio Source Separation Dataset with Multilingual Support.
+https://arxiv.org/abs/2407.07275

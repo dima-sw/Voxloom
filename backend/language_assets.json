@@ -1,0 +1,132 @@
+{
+  "whisper-base": {
+    "repo": "https://huggingface.co/openai/whisper-base",
+    "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb",
+    "files": {
+      "added_tokens.json": [
+        34604,
+        "9715fd2243b6f06a5858b5e32950d2853f73dd5bc201aafcf76f5082a2d8acd1"
+      ],
+      "config.json": [
+        1983,
+        "a153c53883a6799b6f056b4a8d1a515c9926d03994682ba88a7616618d7da0c1"
+      ],
+      "generation_config.json": [
+        3807,
+        "444b3f636d2fff89dd9ecf549e2a085b61f7ff0fa0246d4628bac6a3b8cc9ba4"
+      ],
+      "merges.txt": [
+        493869,
+        "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6"
+      ],
+      "model.safetensors": [
+        290403936,
+        "07cadb9f25677c8d50df603e66a98fbd842cce45047139baeb16e6219a1e807b"
+      ],
+      "normalizer.json": [
+        52666,
+        "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd"
+      ],
+      "preprocessor_config.json": [
+        184990,
+        "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666"
+      ],
+      "README.md": [
+        19811,
+        "72895b74a093b6a84ded3eecb5d9c8ebaa2d271d16d37ee0fb0115b6fe62c36c"
+      ],
+      "special_tokens_map.json": [
+        2194,
+        "e67ae3a0aaa99abcd9f187138e12db1f65c16a14761c50ef10eef2c174a7a691"
+      ],
+      "tokenizer.json": [
+        2480466,
+        "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566"
+      ],
+      "tokenizer_config.json": [
+        282683,
+        "2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce"
+      ],
+      "vocab.json": [
+        835550,
+        "8f680bba319e01a653d2e8a5dbc17a9157179e0576e6ce74ce0c06356c6e24f9"
+      ]
+    }
+  },
+  "opus-mt-it-en": {
+    "repo": "https://huggingface.co/Helsinki-NLP/opus-mt-it-en",
+    "revision": "42556a0848fc726f4d27399f20b19ff6f01afe11",
+    "files": {
+      "config.json": [
+        1381,
+        "579f74b8a178cb5d006a521e497d2de643185160d45da2df7cdf2cda65ea2861"
+      ],
+      "generation_config.json": [
+        293,
+        "ea4841f72bf72890019c5f16c102cd6778220d09e825acf624006d4fb281b7ef"
+      ],
+      "pytorch_model.bin": [
+        343642677,
+        "7b16287e467858b369c477d39498427197500a6b477e3d76c2fbcc54d915d8f3"
+      ],
+      "README.md": [
+        901,
+        "45a950bcb79576832baf346543ac3fe054d4fb2a03f713dc255b27811f4c0cbd"
+      ],
+      "source.spm": [
+        813709,
+        "1bd307e2756991d470e4b40172147f7889b46a323b1a9a2150e66274825b1f21"
+      ],
+      "target.spm": [
+        789549,
+        "5d0ea845f1daa59c379e797de366607b75594935f7c6d476c933e527bf25e0a8"
+      ],
+      "tokenizer_config.json": [
+        42,
+        "2eeda0090411c6702e1b236e9198967c4c747017102d5d7823bcae171d76b68e"
+      ],
+      "vocab.json": [
+        2369833,
+        "f4ea61764cde265f25c2824bfe5b945685526ede81c5f2f76715a5652a63ccdb"
+      ]
+    }
+  },
+  "opus-mt-en-it": {
+    "repo": "https://huggingface.co/Helsinki-NLP/opus-mt-en-it",
+    "revision": "be5a254d936f1a8c8da080406ca582a6615e6658",
+    "files": {
+      "config.json": [
+        1381,
+        "e0500492a3168b45a79bb6e3f0373d0190a9e3730e83d1316628b31f1b5a50c0"
+      ],
+      "generation_config.json": [
+        293,
+        "c0cc5483695bbbb0afe1e53dff3bcd506ffef6cd885d44a7525cbc508ee80aae"
+      ],
+      "pytorch_model.bin": [
+        342936789,
+        "1decb91168d69a3018363d61bc7130155a2821f949e74a40b66788b5bc07d7d1"
+      ],
+      "README.md": [
+        895,
+        "c478ba7a5c5ecc7cb608fdbf807cdf69e48e4d713626efc8a2494375497ca185"
+      ],
+      "source.spm": [
+        789468,
+        "2efff2c37e51842c2817a6770280979b5dd803cebbe2928e576d42a888f89537"
+      ],
+      "target.spm": [
+        813725,
+        "ef5b179cd5933782af78595099807b5c0156bd67665e4c3af425c7aec6d02d34"
+      ],
+      "tokenizer_config.json": [
+        42,
+        "1262baf4a7f2abac3302db61836ddea05b981562ce45ee70ecf0e7094dc92a7e"
+      ],
+      "vocab.json": [
+        2351575,
+        "eb0d25eea013793e15cd574a698105dc147a5d4ba522ba5ddb8fb7554c51d37b"
+      ]
+    }
+  }
+}

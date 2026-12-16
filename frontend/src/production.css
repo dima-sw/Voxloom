@@ -1,0 +1,13 @@
+.timeline { overflow: auto; max-height: 425px; border: 1px solid var(--line); border-radius: 10px; }
+.timeline-scale { position: relative; height: 30px; background: var(--raised); font-size: 11px; color: var(--muted); }
+.timeline-scale span { position: absolute; padding: 6px 4px; border-left: 1px solid var(--border); }
+.track-controls { position: sticky; left: 0; width: min(910px, 100%); padding: 6px 8px; background: var(--nav); flex-wrap: wrap; }
+.track-controls > input:first-child { flex: 1 1 180px; width: auto; }
+.track-controls .select { flex: 1 1 165px; }
+.track-controls label { flex: none; }
+.track-controls input[type=number] { width: 70px; flex: none; }
+.track-lane { position: relative; height: 56px; background-image: linear-gradient(90deg, var(--line) 1px, transparent 1px); border-bottom: 1px solid var(--line); }
+.timeline-clip { position: absolute; top: 8px; height: 37px; justify-content: flex-start; overflow: hidden; background: var(--accent-bg); border-color: #744533; color: #ffc0ab; cursor: grab; }
+.timeline-clip .lucide { height: 14px; width: 14px; }
+.dub-line { display: grid; grid-template-columns: minmax(100px,.4fr) minmax(200px,1.8fr) minmax(140px,.7fr); gap: 12px; align-items: start; }
+@media (max-width: 800px) { .dub-line { grid-template-columns: 1fr; } }

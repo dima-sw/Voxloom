@@ -1,0 +1,10 @@
+Kokoro-82M v1.0, by hexgrad. The model weights are distributed under Apache-2.0.
+Model card and original credits: https://huggingface.co/hexgrad/Kokoro-82M
+ONNX conversion and voice bundle from thewh1teagle/kokoro-onnx:
+https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1
+The separate kokoro-onnx Python package is MIT licensed.
+
+The original model card credits two sources of CC BY training audio:
+Koniwa tnc (CC BY 3.0) and SIWIS (CC BY 4.0).
+https://huggingface.co/hexgrad/Kokoro-82M#creative-commons-attribution
+The audio datasets are not included in this archive.
