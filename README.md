@@ -1,4 +1,9 @@
-# LocalVoice Studio
+<p align="center">
+  <img src="./logo.png" width="220" height="220" alt="Voxloom logo">
+</p>
+
+<h1 align="center">Voxloom</h1>
+<p align="center"><strong>Weave your own voice.</strong></p>
 
 LocalVoice Studio is a Windows application for AI voice generation and audio production. It combines local speech models with a voice library, audio editor and dubbing tools. The interface and supported speech workflows cover English and Italian.
 
